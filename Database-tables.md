@@ -6,12 +6,27 @@ All fields are varchar unless otherwise specified.
 - lastname
 - party
 
+**election**
+- electionType
+- state
+- electionID
+
 **login_data**
 - username
 - password
 - firstname
 - lastname
 - privilege
+
+**precinct**
+- zip
+- precinct_id
+
+**state_geography**
+- state
+- zip
+- country
+- city
 
 **voter_registration**
 - username
