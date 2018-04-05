@@ -7,9 +7,9 @@ All fields are varchar unless otherwise specified.
 - party
 
 **election**
-- electionType
+- election_type
 - state
-- electionID
+- election_id
 
 **login_data**
 - username
