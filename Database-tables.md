@@ -5,6 +5,9 @@ All fields are varchar unless otherwise specified.
 - firstname
 - lastname
 - party
+- precinct
+- election_id
+- position
 
 **election**
 - election_type
