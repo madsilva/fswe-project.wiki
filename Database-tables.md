@@ -41,3 +41,9 @@ All fields are varchar unless otherwise specified.
 - social_security
 - id_number
 - approved
+
+
+**security_questions**
+- pet
+- city
+- school
